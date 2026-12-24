@@ -1964,7 +1964,7 @@
     },
     {
         "name": "いの",
-        "cardNum": 53,
+        "cardNum": 54,
         "cards": [
             {
                 "card_num": "B02044",
@@ -2229,6 +2229,11 @@
             {
                 "card_num": "PR326",
                 "title": "服部平次",
+                "package": "PRカード"
+            },
+            {
+                "card_num": "PR362",
+                "title": "シェリー",
                 "package": "PRカード"
             }
         ]
